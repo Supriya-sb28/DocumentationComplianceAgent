@@ -1,0 +1,234 @@
+[
+    {
+        "text": "+ New Application",
+        "tag": "BUTTON"
+    },
+    {
+        "text": "My Applications",
+        "tag": "A"
+    },
+    {
+        "text": "My Applications",
+        "tag": "SPAN"
+    },
+    {
+        "text": "Facilities",
+        "tag": "A"
+    },
+    {
+        "text": "Facilities",
+        "tag": "SPAN"
+    },
+    {
+        "text": "Action Items",
+        "tag": "A"
+    },
+    {
+        "text": "Action Items",
+        "tag": "SPAN"
+    },
+    {
+        "text": "User Management",
+        "tag": "A"
+    },
+    {
+        "text": "User Management",
+        "tag": "SPAN"
+    },
+    {
+        "text": "Announcements",
+        "tag": "A"
+    },
+    {
+        "text": "Announcements",
+        "tag": "SPAN"
+    },
+    {
+        "text": "Settings",
+        "tag": "A"
+    },
+    {
+        "text": "Settings",
+        "tag": "SPAN"
+    },
+    {
+        "text": "FAQs",
+        "tag": "A"
+    },
+    {
+        "text": "FAQs",
+        "tag": "SPAN"
+    },
+    {
+        "text": "Tickets",
+        "tag": "A"
+    },
+    {
+        "text": "Tickets",
+        "tag": "SPAN"
+    },
+    {
+        "text": "Contact",
+        "tag": "A"
+    },
+    {
+        "text": "Contact",
+        "tag": "SPAN"
+    },
+    {
+        "text": "Take a Tour",
+        "tag": "BUTTON"
+    },
+    {
+        "text": "My Applications",
+        "tag": "H1"
+    },
+    {
+        "text": "13",
+        "tag": "BUTTON"
+    },
+    {
+        "text": "13",
+        "tag": "SPAN"
+    },
+    {
+        "text": "AD",
+        "tag": "BUTTON"
+    },
+    {
+        "text": "AD",
+        "tag": "SPAN"
+    },
+    {
+        "text": "AD",
+        "tag": "SPAN"
+    },
+    {
+        "text": "All0",
+        "tag": "BUTTON"
+    },
+    {
+        "text": "0",
+        "tag": "SPAN"
+    },
+    {
+        "text": "Patient Needs Waiver (PNW) Request",
+        "tag": "BUTTON"
+    },
+    {
+        "text": "Program Flexibility (PF) Request",
+        "tag": "BUTTON"
+    },
+    {
+        "text": "Workforce Shortage Waiver (WSW) Request",
+        "tag": "BUTTON"
+    },
+    {
+        "text": "All Applications\n0",
+        "tag": "BUTTON"
+    },
+    {
+        "text": "0",
+        "tag": "SPAN"
+    },
+    {
+        "text": "Draft 0",
+        "tag": "BUTTON"
+    },
+    {
+        "text": "0",
+        "tag": "SPAN"
+    },
+    {
+        "text": "Submitted 0",
+        "tag": "BUTTON"
+    },
+    {
+        "text": "0",
+        "tag": "SPAN"
+    },
+    {
+        "text": "Reopen 0",
+        "tag": "BUTTON"
+    },
+    {
+        "text": "0",
+        "tag": "SPAN"
+    },
+    {
+        "text": "In Review 0",
+        "tag": "BUTTON"
+    },
+    {
+        "text": "0",
+        "tag": "SPAN"
+    },
+    {
+        "text": "Rejected 0",
+        "tag": "BUTTON"
+    },
+    {
+        "text": "0",
+        "tag": "SPAN"
+    },
+    {
+        "text": "Approved 0",
+        "tag": "BUTTON"
+    },
+    {
+        "text": "0",
+        "tag": "SPAN"
+    },
+    {
+        "text": "Evaluator Review 0",
+        "tag": "BUTTON"
+    },
+    {
+        "text": "0",
+        "tag": "SPAN"
+    },
+    {
+        "text": "Manager Review 0",
+        "tag": "BUTTON"
+    },
+    {
+        "text": "0",
+        "tag": "SPAN"
+    },
+    {
+        "text": "Revoked 0",
+        "tag": "BUTTON"
+    },
+    {
+        "text": "0",
+        "tag": "SPAN"
+    },
+    {
+        "text": "Expired 0",
+        "tag": "BUTTON"
+    },
+    {
+        "text": "0",
+        "tag": "SPAN"
+    },
+    {
+        "text": "Rows per page",
+        "tag": "SPAN"
+    },
+    {
+        "text": "10",
+        "tag": "BUTTON"
+    },
+    {
+        "text": "10",
+        "tag": "SPAN"
+    },
+    {
+        "text": "Applications by Type",
+        "tag": "H3"
+    },
+    {
+        "text": "Applications Overview",
+        "tag": "H3"
+    }
+]

@@ -1,0 +1,13 @@
+playwright
+pypdf
+python-dotenv
+groq
+langchain
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+faiss-cpu
+sentence-transformers
+transformers
+huggingface-hub
+numpy

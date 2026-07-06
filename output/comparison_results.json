@@ -1,0 +1,42 @@
+[
+    {
+        "ui_text": "+ New Application",
+        "result": "```json\n{\n  \"status\": \"Non-Compliant\",\n  \"reason\": \"The provided website UI text '+ New Application' is not mentioned in the guideline.\",\n  \"expected\": \"The guideline should include all the text used in the website UI.\",\n  \"actual\": \"The guideline does not include the '+ New Application' text.\"\n}\n```"
+    },
+    {
+        "ui_text": "My Applications",
+        "result": "```json\n{\n  \"status\": \"Compliant\",\n  \"reason\": \"The website UI text matches the guideline.\",\n  \"expected\": \"My Applications\",\n  \"actual\": \"My Applications\"\n}\n```"
+    },
+    {
+        "ui_text": "My Applications",
+        "result": "```json\n{\n  \"status\": \"Compliant\",\n  \"reason\": \"The website UI text matches the guideline.\",\n  \"expected\": \"My Applications\",\n  \"actual\": \"My Applications\"\n}\n```"
+    },
+    {
+        "ui_text": "Facilities",
+        "result": "```json\n{\n  \"status\": \"Compliant\",\n  \"reason\": \"The website UI text matches the guideline description.\",\n  \"expected\": \"Facilities page with status filters, facilities table, and Facilities Status Overview as described in the guideline.\",\n  \"actual\": \"Facilities\"\n}\n```"
+    },
+    {
+        "ui_text": "Facilities",
+        "result": "```json\n{\n  \"status\": \"Compliant\",\n  \"reason\": \"The website UI text matches the guideline description.\",\n  \"expected\": \"Facilities page with status filters, facilities table, and Facilities Status Overview as described in the guideline.\",\n  \"actual\": \"Facilities\"\n}\n```"
+    },
+    {
+        "ui_text": "Action Items",
+        "result": "```json\n{\n  \"status\": \"Compliant\",\n  \"reason\": \"The website UI text matches the guideline description.\",\n  \"expected\": \"Action Items page with items table and status summary chart\",\n  \"actual\": \"Action Items\"\n}\n```"
+    },
+    {
+        "ui_text": "Action Items",
+        "result": "```json\n{\n  \"status\": \"Compliant\",\n  \"reason\": \"The website UI text matches the guideline description.\",\n  \"expected\": \"Action Items\",\n  \"actual\": \"Action Items\"\n}\n```"
+    },
+    {
+        "ui_text": "User Management",
+        "result": "{\n  \"status\": \"Compliant\",\n  \"reason\": \"The UI text matches the guideline\",\n  \"expected\": \"User Management\",\n  \"actual\": \"User Management\"\n}"
+    },
+    {
+        "ui_text": "User Management",
+        "result": "{\n  \"status\": \"Compliant\",\n  \"reason\": \"The UI text matches the guideline\",\n  \"expected\": \"User Management\",\n  \"actual\": \"User Management\"\n}"
+    },
+    {
+        "ui_text": "Announcements",
+        "result": "```json\n{\n  \"status\": \"Compliant\",\n  \"reason\": \"The website UI text matches the guideline description.\",\n  \"expected\": \"Announcements page with title, status badge, priority badge, and date.\",\n  \"actual\": \"Announcements\"\n}\n```"
+    }
+]
